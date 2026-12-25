@@ -1,13 +1,13 @@
 {
-  "name": "helioslauncher",
-  "version": "2.2.1",
-  "productName": "Helios Launcher",
-  "description": "Modded Minecraft Launcher",
-  "author": "Daniel Scalzi (https://github.com/dscalzi/)",
+  "name": "GSLauncher",
+  "version": "1.0.0",
+  "productName": "GS Launcher",
+  "description": "GS RPG Launcher",
+  "author": "s2ovv (https://github.com/s2ovv)",
   "license": "UNLICENSED",
-  "homepage": "https://github.com/dscalzi/HeliosLauncher",
+  "homepage": "https://github.com/s2ovv/GSLauncher",
   "bugs": {
-    "url": "https://github.com/dscalzi/HeliosLauncher/issues"
+    "url": "https://github.com/s2ovv/GSLauncher/issues"
   },
   "private": true,
   "main": "index.js",
@@ -41,12 +41,16 @@
   },
   "devDependencies": {
     "@stylistic/eslint-plugin": "^5.6.1",
-    "electron": "^39.2.7",
+    "electron": "^39.8.10",
     "electron-builder": "^26.4.0",
     "eslint": "^9.39.2"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+    "url": "git+https://github.com/s2ovv/GSLauncher.git"
+  },
+  "allowScripts": {
+    "electron@39.8.10": true,
+    "electron-winstaller@5.4.0": true
   }
 }
