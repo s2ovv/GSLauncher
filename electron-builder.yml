@@ -1,6 +1,8 @@
 appId: 'gslauncher'
 productName: 'GS Launcher'
-artifactName: '${productName}-setup-${version}.${ext}'
+
+# 배포 파일명: macOS 다운로드 주소(uicore.js)와 동일하게 공백 없이 생성
+artifactName: 'GSLauncher-setup-${version}.${ext}'
 
 copyright: 'Copyright © 2026 s2ovv'
 
@@ -14,8 +16,8 @@ extraResources:
   - 'libraries'
 
 # Windows Configuration
-win: 
-  target: 
+win:
+  target:
     - target: 'nsis'
       arch: 'x64'
 
@@ -33,11 +35,11 @@ mac:
       arch:
         - 'x64'
         - 'arm64'
-  artifactName: '${productName}-setup-${version}-${arch}.${ext}'
+  artifactName: 'GSLauncher-setup-${version}-${arch}.${ext}'
   category: 'public.app-category.games'
 
 # Linux Configuration
-linux: 
+linux:
   target: 'AppImage'
   maintainer: 's2ovv'
   vendor: 's2ovv'
@@ -45,7 +47,13 @@ linux:
   description: 'GS RPG server'
   category: 'Game'
 
-
 directories:
   buildResources: 'build'
   output: 'dist'
+
+# GitHub Releases 자동 배포 및 electron-updater 피드
+publish:
+  provider: github
+  owner: s2ovv
+  repo: GSLauncher
+  releaseType: release
